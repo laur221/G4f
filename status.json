@@ -3,8 +3,8 @@
   "ok": true,
   "error": null,
   "suspended": false,
-  "remainingSeconds": 155069,
-  "remainingLabel": "43:04:29",
+  "remainingSeconds": 163463,
+  "remainingLabel": "45:24:23",
   "online": true,
   "resources": {
     "cpu": "71.2%/ 100%",
@@ -14,7 +14,7 @@
     "network": "↓493.00 Bytes/s ↑0 Bytes/s",
     "networkNum": 493
   },
-  "finishedAt": "2027-01-01T16:40:16.513Z",
+  "finishedAt": "2027-01-01T23:37:19.498Z",
   "addedMinutes": 442,
   "adsUsed": 15,
   "skipped": true
